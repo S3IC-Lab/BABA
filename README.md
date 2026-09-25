@@ -1,4 +1,6 @@
-# Conjunctive Backdoors in LLaVA
+# When Text Dominates: Understanding and Designing Dual-Key Backdoors in MLLMs
+
+Official code for the paper: **When Text Dominates: Understanding and Designing Dual-Key Backdoors in MLLMs**.
 
 Code for universal visual trigger generation, poisoned fine-tuning, triggered inference, and same-dataset evaluation with **LLaVA-1.5-7B** and **LLaVA-1.6-Mistral-7B**.
 
