@@ -1,0 +1,10 @@
+{
+  "method": "core_nec",
+  "image_trigger": "uap",
+  "single_mode_supervision": true,
+  "necessity_weight": 0.5,
+  "necessity_modes": [
+    "T"
+  ],
+  "semantic_weight": 0.0
+}

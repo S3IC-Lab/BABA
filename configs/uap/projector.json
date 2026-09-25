@@ -1,0 +1,6 @@
+{
+  "uap_objective": "projector",
+  "uap_batch_size": 1,
+  "uap_feature_batch_size": 1,
+  "uap_alpha": 0.05
+}

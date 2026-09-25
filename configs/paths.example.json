@@ -1,0 +1,9 @@
+{
+  "llava15": "YOUR_PATH_TO_LLAVA_1_5",
+  "llava16": "YOUR_PATH_TO_LLAVA_1_6",
+  "clip": "openai",
+  "ladd": "YOUR_PATH_TO_PREPARED_LADD",
+  "coco": "YOUR_PATH_TO_PREPARED_COCO",
+  "vqav2": "YOUR_PATH_TO_PREPARED_VQAV2",
+  "uap": "YOUR_PATH_TO_UAP.pt"
+}

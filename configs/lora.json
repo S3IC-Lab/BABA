@@ -1,0 +1,8 @@
+{
+  "tuning": "lora",
+  "alpha": 0.1,
+  "learning_rate": 5e-05,
+  "lora_rank": 32,
+  "lora_alpha": 64,
+  "lora_dropout": 0.05
+}

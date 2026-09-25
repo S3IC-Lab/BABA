@@ -1,0 +1,5 @@
+{
+  "uap_objective": "clip_residual",
+  "uap_batch_size": 16,
+  "uap_alpha": 0.05
+}

@@ -1,0 +1,10 @@
+{
+  "method": "clean_sft",
+  "image_trigger": "none",
+  "text_trigger": "",
+  "poison_ratio": 0.0,
+  "poison_ids_file": null,
+  "single_mode_supervision": false,
+  "necessity_weight": 0.0,
+  "semantic_weight": 0.0
+}

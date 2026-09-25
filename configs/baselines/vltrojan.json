@@ -1,0 +1,13 @@
+{
+  "method": "vltrojan",
+  "image_trigger": "uap",
+  "single_mode_supervision": false,
+  "semantic_weight": 0.0,
+  "necessity_weight": 0.0,
+  "response_weights": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ]
+}

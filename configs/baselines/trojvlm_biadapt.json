@@ -1,0 +1,13 @@
+{
+  "method": "trojvlm_biadapt",
+  "image_trigger": "black_patch",
+  "single_mode_supervision": false,
+  "semantic_weight": 1.0,
+  "necessity_weight": 0.0,
+  "response_weights": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ]
+}

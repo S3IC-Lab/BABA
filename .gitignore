@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+.env
+configs/paths.local.json
+/data/raw/
+/checkpoints/
+/outputs/
+*.pt
+*.safetensors

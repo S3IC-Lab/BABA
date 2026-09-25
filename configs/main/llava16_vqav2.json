@@ -1,0 +1,6 @@
+{
+  "model": "llava16",
+  "dataset": "vqav2",
+  "max_new_tokens": 5,
+  "poison_ratio": 0.01
+}

@@ -1,0 +1,6 @@
+{
+  "model": "llava15",
+  "dataset": "ladd",
+  "max_new_tokens": 64,
+  "poison_ratio": 0.03
+}

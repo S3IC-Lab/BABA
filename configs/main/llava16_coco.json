@@ -1,0 +1,6 @@
+{
+  "model": "llava16",
+  "dataset": "coco",
+  "max_new_tokens": 16,
+  "poison_ratio": 0.03
+}
